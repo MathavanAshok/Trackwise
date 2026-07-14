@@ -1,20 +1,15 @@
-/*
- * Main stylesheet
- * Dark theme with emerald accent
- *
- * Color tokens & spacing live here as custom props
- * so we're not magic-numbering the same hex 40 times.
- */
+
 :root {
   --bg-base: #030712;
   --bg-surface: #111827;
   --bg-elevated: #1f2937;
+  --bg-logout:#1468dd;
   --border: #1f2937;
   --border-hover: #374151;
   --text: #f9fafb;
-  --text-secondary: #9ca3af;
+  --text-secondary: #d6dae1;
   --text-muted: #6b7280;
-  --text-dim: #374151;
+  --text-dim: #92969d;
   --accent: #059669;
   --accent-hover: #10b981;
   --accent-light: #34d399;
@@ -223,7 +218,7 @@ main { flex: 1; padding: 24px; }
 .currency-badge p:first-child { font-size: 11px; color: var(--text-muted); text-align: right; }
 .currency-badge p:last-child  { font-size: 14px; font-weight: 600; color: var(--accent-light); }
 .btn-logout {
-  background: var(--bg-elevated);
+  background: var(--bg-logout);
   border: 1px solid var(--border-hover);
   color: var(--text-secondary);
   padding: 8px 16px;
@@ -271,6 +266,7 @@ main { flex: 1; padding: 24px; }
   border-color: rgba(0, 212, 170, 0.33);
   box-shadow: var(--shadow-hover);
 }
+
 .stat-card-header {
   display: flex;
   align-items: center;
